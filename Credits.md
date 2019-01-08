@@ -1,4 +1,4 @@
-**Santanu Das**
+* **Santanu Das**
 The research has been carried out and the software package SIToolBox has been developed by Santanu Das.
 ** Shabbir Shaikh **
 He helped in finding a missing factor of $2$ in the origional work~\cite{Das2015}. He also helped in multiple bug fixing and testing the algorithm by running it on different datasets.  
