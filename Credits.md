@@ -1,9 +1,9 @@
 * **Santanu Das**
 The research has been carried out and the software package SIToolBox has been developed by Santanu Das.
 * **Shabbir Shaikh**
-He helped in finding a missing factor of _2_ in the origional work~\cite{Das2015}. He also helped in multiple bug fixing and testing the algorithm by running it on different datasets.  
+He helped in finding a missing factor of _2_ in the origional work [Bayesian inference on the sphere beyond statistical isotropy](https://arxiv.org/abs/1509.07137). He also helped in multiple bug fixing and testing the algorithm by running it on different datasets.  
 * **Benjamin D. Wandelt**
-He proposed the algorithm for `bestmitor` and `betaestimator`, which has been discussed in detail in \cite{Das2015}.
+He proposed the algorithm for `bestmitor` and `betaestimator`, which has been discussed in detail in Bayesian inference on the sphere beyond statistical isotropy](https://arxiv.org/abs/1509.07137).
 * **Tarun Souradeep**
 He proposed the project and contributed in several interesting discussions related to the project. 
 * **Nidhi Panth and Aditya Rotti** 
